@@ -147,7 +147,7 @@ The notebook trains all models from scratch. Trained model files are not include
 - The dataset was provided by the programme mentor (3MTT x WESOnline, Cohort 4).
 - An AI assistant (Claude) was used for guidance on code structure, explanations and drafting.
 - Libraries used: scikit-learn, XGBoost, imbalanced-learn, Pandas, NumPy, Matplotlib and Seaborn.
-- 
+  
 ## Author
 
 **Isa Haruna Aliyu** — 3MTT × WESOnline (DeepTech_Ready) Cohort 4
